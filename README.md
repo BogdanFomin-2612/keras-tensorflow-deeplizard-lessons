@@ -1,6 +1,6 @@
 # Keras with TensorFlow – Deep Learning Course
 
-A Google Colab notebook where I worked through the
+IPYNB notebook where I worked through the
 [TensorFlow - Python Deep Learning Neural Network API](https://www.youtube.com/playlist?list=PLZbbT5o_s2xrwRnXk_yCPtnqqo4_u2YGL)
 video course by **deeplizard** (21 videos). The code follows the lessons step by step.
 Section headings and code comments in the notebook are in Polish.
