@@ -39,7 +39,7 @@ Both datasets are downloaded automatically by the notebook.
 
 ## How to run
 
-1. Open the notebook in Google Colab.
+1. Open the notebook in [Google Colab](https://colab.research.google.com/).
 2. Turn on the GPU: *Runtime → Change runtime type → T4 GPU*.
 3. For the MobileNet section, upload three images to `data/MobileNet-samples`: `1.PNG` (lizard), `2.PNG` (espresso), `3.PNG` (strawberry).
 4. *Runtime → Run all*.
